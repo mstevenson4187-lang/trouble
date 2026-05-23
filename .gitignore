@@ -32,6 +32,14 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# local-only submission storage (dev fallback when Supabase env vars not set)
+/data/*.json
+
+# local dev tooling (paths are user-specific)
+/.claude/
+/start-dev.sh
 
 # vercel
 .vercel
